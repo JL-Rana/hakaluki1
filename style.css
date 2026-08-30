@@ -5,7 +5,6 @@
 }
 
 
-
 nav{
     display: flex;
     justify-content: space-between;
@@ -54,7 +53,7 @@ nav{
     
 }
 .hero-content h1{
-    color: darkred;
+    color: rgb(0, 255, 0);
     font-size: 60px;
     margin-bottom: 20px;
 }
