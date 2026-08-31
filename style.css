@@ -2,14 +2,14 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    
 }
-
 
 nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1rem 5%;
+    padding: .3rem 5%;
 }
 
 .nav-list{
@@ -17,17 +17,58 @@ nav{
     display: flex;
     list-style: none;
     gap: 2rem;
+
     
 
 }
 
 .navbar a {
     text-decoration: none;
+    font-size: 18px;
+}
+
+.navbar a:hover{
+    color: white;
+    background-color: green;
+    padding: 8px 18px;
+    border-radius: 8%;
+    transition: 0.5s;
+
 }
 .logo{
-    font-size: 3 rem;
+    font-size: 2rem;
     font-weight: 700;
     letter-spacing: 1px;
+}
+
+.searc {
+    display: flex;
+    align-items: center;
+
+    width: 250px;
+    height: 40px;
+
+    border: 1px solid rgba(0, 0, 255, 0.864);
+    border-radius: 20px;
+
+    padding: 0 12px;
+}
+
+.searc input {
+    border: none;
+    outline: none;
+
+    flex: 1;
+    font-size: 18px;
+}
+
+.user button {
+    border: none;
+    background: none;
+
+    cursor: pointer;
+
+    font-size: 18px;
 }
 
 .user{
@@ -63,6 +104,23 @@ nav{
     font-size: 18px;
     line-height: 1.6;
     margin-bottom: 25px;
+}
+
+.hero-content button{
+    background-color: green;
+    color: white;
+    padding: 16px 32px;
+    font-size: 16px;
+    border-radius: 20px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+}
+
+.hero-content button:hover{
+    background-color: darkgreen;
+    transform: translateY(-2px);
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgb(47, 210, 255)
 }
 
 .info-card {
@@ -109,7 +167,32 @@ nav{
     height: 250px;
     object-fit: cover;
     display: block;
+    padding-bottom: 15px;
 }
+
+.product img:hover{
+    box-shadow: 0px 3px 5px gray;
+    transform: translate(3px, -3px);
+    transition-duration: 0.4s;
+}
+.price-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 20px;
+}
+
+.price-button button a{
+    text-decoration: none;
+    color: white;
+}
+
+.price-button button{
+    background: orange;
+    padding: 7px 10px;
+    border-radius: 7px;
+}
+
 
 .main{
     display: flex;
@@ -156,6 +239,11 @@ nav{
     margin-bottom: 30px;
 }
 
+.rating{
+    padding: 10px 2px
+}
+
+
 
 
 .image {
@@ -168,3 +256,24 @@ nav{
     object-fit: cover;
     border-radius: 15px;
 }
+
+.buy-add{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    font-size: 18px;
+
+}
+.buy-add button{
+    background: orange;
+    height: 40px;
+    width: 80px;
+    border-radius:8px ;
+    font-size: 18px;
+}
+
+.buy-add i{
+    font-size: 30px;
+}
+
